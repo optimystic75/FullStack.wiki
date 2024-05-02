@@ -230,9 +230,7 @@ JavaScript proporciona una variedad de métodos para manipular cadenas (strings)
 
 Estas son solo tres de las muchas funciones de la clase `String` en JavaScript. Hay muchas otras funciones útiles para manipular cadenas, como `substring`, `charAt`, `split`, etc.
 
-
-
-Aquí tienes más ejemplos de métodos de la clase `String` en JavaScript:
+Veamos más ejemplos de métodos de la clase `String` en JavaScript:
 
 4. **`String.prototype.substring()`**:
 
