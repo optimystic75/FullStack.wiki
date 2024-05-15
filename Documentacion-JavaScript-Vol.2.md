@@ -59,6 +59,9 @@ Estos son los tipos principales de bucles en JavaScript. Cada uno tiene su uso e
 
 ### ¿Cuáles son las diferencias entre const, let y var?
 
+![const var let](https://github.com/optimystic75/FullStack/assets/149194577/583755ca-cd1f-4898-9cf4-335f71053f1a)
+
+
 En JavaScript, `var`, `let` y `const` son palabras clave utilizadas para declarar variables, pero tienen diferencias significativas en términos de alcance y capacidad de reasignación. 
 
 1. **`var`**:
@@ -407,6 +410,9 @@ El spread operator facilita trabajar con datos y permite escribir código más l
 
 La programación orientada a objetos (POO) es un paradigma de programación que se centra en el uso de objetos para organizar y estructurar el código. Los objetos son entidades que combinan datos (en forma de atributos o propiedades) y comportamiento (en forma de métodos o funciones). En POO, el diseño de los programas se basa en crear clases, que son plantillas para definir objetos.
 
+![POO](https://github.com/optimystic75/FullStack/assets/149194577/e46f8d2d-8051-48e4-89dd-94a71e70011c)
+
+
 Aquí hay algunos conceptos clave de la programación orientada a objetos:
 
 1. **Clase**: Es una plantilla o modelo que define los atributos y métodos que deben tener los objetos de ese tipo. Una clase puede ser vista como un diseño a partir del cual se crean los objetos.
@@ -624,7 +630,7 @@ promesa
 
 El siguiente gráfico ilustra el funcionamiento de las **Promesas** en JavaScript:
 
-![image-1582215000590-ffa807c19d5f6959de485fc66664e123](https://github.com/optimystic75/FullStack/assets/149194577/37a38d1e-20ad-4c6e-88d1-1de3d50c6a95)
+![Captura de Pantalla 2024-05-16 a las 0 28 19](https://github.com/optimystic75/FullStack/assets/149194577/78eeddbc-1e9a-45b5-850b-023a92271939)
 
 
 Las promesas se han vuelto una parte integral de la programación asincrónica en JavaScript, especialmente desde la introducción de `async` y `await` para manejar promesas de forma más legible.
