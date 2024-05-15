@@ -563,6 +563,9 @@ Una promesa puede estar en uno de los siguientes estados:
 - **Cumplida**: La operación se completó con éxito y la promesa contiene el valor resultante.
 - **Rechazada**: La operación falló y la promesa contiene el motivo del rechazo.
 
+![promises](https://github.com/optimystic75/FullStack/assets/149194577/9ffb2358-28ad-428e-a345-4875ced17214)
+
+
 Puedes crear una promesa utilizando el constructor `Promise`:
 
 ```javascript
@@ -621,7 +624,7 @@ promesa
 
 El siguiente gráfico ilustra el funcionamiento de las **Promesas** en JavaScript:
 
-![Captura de Pantalla 2024-05-16 a las 0 28 19](https://github.com/optimystic75/FullStack/assets/149194577/662bd0c4-d623-4838-ac7e-61ba43d466b2)
+![image-1582215000590-ffa807c19d5f6959de485fc66664e123](https://github.com/optimystic75/FullStack/assets/149194577/37a38d1e-20ad-4c6e-88d1-1de3d50c6a95)
 
 
 Las promesas se han vuelto una parte integral de la programación asincrónica en JavaScript, especialmente desde la introducción de `async` y `await` para manejar promesas de forma más legible.
@@ -630,7 +633,7 @@ Las promesas se han vuelto una parte integral de la programación asincrónica e
 
 ### ¿Qué hacen async y await por nosotros?
 
-`async` y `await` son palabras clave en programación que se utilizan para manejar código asíncrono de una manera más legible y estructurada. Se utilizan en muchos lenguajes de programación, incluidos JavaScript y Python, para facilitar el trabajo con operaciones que pueden tardar en completarse, como llamadas a bases de datos, solicitudes de red o cualquier otra operación que implique E/S (entrada/salida). 
+`async` y `await` son palabras clave en programación que se utilizan para manejar **código asíncrono** de una manera más legible y estructurada. Se utilizan en muchos lenguajes de programación, incluidos JavaScript y Python, para facilitar el trabajo con operaciones que pueden tardar en completarse, como llamadas a bases de datos, solicitudes de red o cualquier otra operación que implique E/S (entrada/salida). 
 
 **async**:
 
