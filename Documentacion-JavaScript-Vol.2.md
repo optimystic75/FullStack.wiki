@@ -555,7 +555,7 @@ Estos ejemplos muestran cómo se puede usar JavaScript para implementar concepto
 
 ### ¿Qué es una promesa en JS?
 
-Una promesa en `JavaScript` es un objeto que representa la eventual terminación (o falla) de una operación asincrónica y su valor resultante. En términos sencillos, es una forma de manejar operaciones asíncronas de una manera más organizada y manejable que los tradicionales callbacks.
+Una promesa en `JavaScript` es un objeto que representa la eventual terminación (o falla) de una operación asincrónica y su valor resultante. En términos sencillos, es una forma de manejar **operaciones asíncronas** de una manera más organizada y manejable que los tradicionales **callbacks**.
 
 Una promesa puede estar en uno de los siguientes estados:
 
@@ -618,6 +618,11 @@ promesa
         console.log('Operación finalizada');
     });
 ```
+
+El siguiente gráfico ilustra el funcionamiento de las **Promesas** en JavaScript:
+
+![Captura de Pantalla 2024-05-16 a las 0 28 19](https://github.com/optimystic75/FullStack/assets/149194577/662bd0c4-d623-4838-ac7e-61ba43d466b2)
+
 
 Las promesas se han vuelto una parte integral de la programación asincrónica en JavaScript, especialmente desde la introducción de `async` y `await` para manejar promesas de forma más legible.
 
