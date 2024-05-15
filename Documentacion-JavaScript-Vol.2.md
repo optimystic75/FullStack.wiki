@@ -170,6 +170,9 @@ Estos ejemplos muestran cómo `var`, `let`, y `const` tienen diferentes comporta
 
 ### ¿Qué es una función de flecha?
 
+![1_KDcs0lfLUWu5RqllLcoaVA](https://github.com/optimystic75/FullStack/assets/149194577/3589fb26-6a47-465e-ba78-5295e693f726)
+
+
 En JavaScript, una función de flecha es una forma más concisa de definir una función. Fue introducida en ECMAScript 6 (ES6) y proporciona una sintaxis más breve en comparación con las funciones tradicionales. Las funciones de flecha se caracterizan por la siguiente sintaxis:
 
 ```javascript
@@ -410,7 +413,8 @@ El spread operator facilita trabajar con datos y permite escribir código más l
 
 La programación orientada a objetos (POO) es un paradigma de programación que se centra en el uso de objetos para organizar y estructurar el código. Los objetos son entidades que combinan datos (en forma de atributos o propiedades) y comportamiento (en forma de métodos o funciones). En POO, el diseño de los programas se basa en crear clases, que son plantillas para definir objetos.
 
-![POO](https://github.com/optimystic75/FullStack/assets/149194577/e46f8d2d-8051-48e4-89dd-94a71e70011c)
+
+![POO copia](https://github.com/optimystic75/FullStack/assets/149194577/9a7e2a2e-8b60-4b96-9428-7a478e60d52c)
 
 
 Aquí hay algunos conceptos clave de la programación orientada a objetos:
