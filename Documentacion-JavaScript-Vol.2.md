@@ -79,6 +79,8 @@ En JavaScript, `var`, `let` y `const` son palabras clave utilizadas para declara
    - **Hoisting**: Las variables declaradas con `const` también son "hoisted", pero con la misma restricción de `let`, no se puede usar antes de declararla.
    - **Inmutabilidad**: Una variable declarada con `const` no puede ser reasignada después de su declaración inicial. Sin embargo, si es un objeto o array, sus propiedades o elementos pueden ser modificados.
 
+![var-let-const (1)](https://github.com/optimystic75/FullStack/assets/149194577/12ecfa4b-9325-4867-a544-403044668426)
+
 En resumen, `var` tiene un alcance de función o global y puede ser reasignada y redeclarada, mientras que `let` y `const` tienen un alcance de bloque. `let` permite la reasignación pero no la redeclaración en el mismo bloque, mientras que `const` es inmutable en términos de reasignación.
 
 Veamos ejemplos prácticos que demuestren cómo funcionan `var`, `let`, y `const` en JavaScript:
@@ -257,7 +259,7 @@ console.log(multiplicar(3, 4)); // Salida: 12
 
 #### Función de flecha como callback
 
-Las funciones de flecha se utilizan a menudo como callbacks debido a su sintaxis concisa:
+Las funciones de flecha se utilizan a menudo como **callbacks** debido a su sintaxis concisa:
 
 ```javascript
 const numeros = [1, 2, 3, 4, 5];
@@ -291,9 +293,11 @@ Estos son solo algunos ejemplos para ilustrar cómo se pueden usar las funciones
 
 ### ¿Qué es la deconstrucción de variables?
 
-La deconstrucción de variables, también conocida como desestructuración o desempacado, es una característica de algunos lenguajes de programación que permite extraer valores de estructuras de datos como listas, tuplas, objetos o diccionarios y asignarlos a variables individuales en una sola operación. Esto facilita trabajar con estructuras complejas de datos al asignar partes de ellas a variables específicas, lo que puede hacer que el código sea más claro y conciso.
+La **deconstrucción de variables**, también conocida como `desestructuración` o `desempacado`, es una característica de algunos lenguajes de programación que permite extraer valores de estructuras de datos como listas, tuplas, objetos o diccionarios y asignarlos a variables individuales en una sola operación. Esto facilita trabajar con estructuras complejas de datos al asignar partes de ellas a variables específicas, lo que puede hacer que el código sea más claro y conciso.
 
-En JavaScript, la deconstrucción de variables (también conocida como desestructuración) es una técnica que te permite extraer valores de arrays, objetos o estructuras complejas y asignarlos a variables individuales de forma concisa y legible. Esta característica se introdujo en ECMAScript 6 (ES6), por lo que es ampliamente utilizada en el desarrollo moderno de JavaScript.
+![destructuring-array](https://github.com/optimystic75/FullStack/assets/149194577/a40f4942-1a98-4ee1-bbca-ed053588809e)
+
+En JavaScript, la deconstrucción de variables (también conocida como desestructuración) es una técnica que te permite extraer valores de `arrays`, `objetos` o `estructuras complejas` y asignarlos a variables individuales de forma concisa y legible. Esta característica se introdujo en **ECMAScript 6 (ES6)**, por lo que es ampliamente utilizada en el desarrollo moderno de JavaScript.
 
 Veamos algunos ejemplos de cómo puedes deconstruir arrays y objetos en JavaScript:
 
@@ -356,7 +360,9 @@ Estos ejemplos ilustran cómo se pueden desestructurar arrays y objetos en JavaS
 
 ### ¿Qué hace el operador de extensión en JS?
 
-El operador de extensión (spread operator) en JavaScript se representa con tres puntos (`...`). Se utiliza para expandir un objeto iterable, como un array o una cadena, en elementos individuales. El spread operator es muy útil en diversas situaciones:
+![spread_syntax_react](https://github.com/optimystic75/FullStack/assets/149194577/adbbfae3-1a09-4a7d-81ff-5370032b4174)
+
+El **operador de extensión** en JavaScript se representa con tres puntos (`...`). Se utiliza para expandir un objeto iterable, como un array o una cadena, en elementos individuales. El `spread operator` es muy útil en diversas situaciones:
 
 1. **Combinar arrays**: Puedes usar el spread operator para combinar dos o más arrays en uno solo:
 
@@ -643,11 +649,13 @@ Las promesas se han vuelto una parte integral de la programación asincrónica e
 
 ### ¿Qué hacen async y await por nosotros?
 
-`async` y `await` son palabras clave en programación que se utilizan para manejar **código asíncrono** de una manera más legible y estructurada. Se utilizan en muchos lenguajes de programación, incluidos JavaScript y Python, para facilitar el trabajo con operaciones que pueden tardar en completarse, como llamadas a bases de datos, solicitudes de red o cualquier otra operación que implique E/S (entrada/salida). 
+![descarga](https://github.com/optimystic75/FullStack/assets/149194577/0ad27c39-340d-4220-aa48-1fc66991e21f)
+
+`async` y `await` son palabras clave en programación que se utilizan para manejar **código asíncrono** de una manera más legible y estructurada. Se utilizan en muchos lenguajes de programación, incluidos **JavaScript** y **Python**, para facilitar el trabajo con operaciones que pueden tardar en completarse, como llamadas a bases de datos, solicitudes de red o cualquier otra operación que implique E/S (entrada/salida). 
 
 **async**:
 
-- La palabra clave `async` se utiliza para definir una función que debe ejecutarse de forma asíncrona.
+- La palabra clave `async` se utiliza para definir una función que debe ejecutarse de forma **asíncrona**.
 - Cuando se marca una función con `async`, esa función automáticamente devuelve una promesa (en JavaScript) o un objeto similar a una futura (en Python) que puede ser esperada.
 - Permite que una función realice operaciones asincrónicas, como solicitar datos de un servidor, y que continúe con el flujo del programa mientras espera que la operación se complete.
 
