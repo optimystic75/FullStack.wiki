@@ -649,7 +649,11 @@ Las promesas se han vuelto una parte integral de la programación asincrónica e
 
 ### ¿Qué hacen async y await por nosotros?
 
-![descarga](https://github.com/optimystic75/FullStack/assets/149194577/0ad27c39-340d-4220-aa48-1fc66991e21f)
+Empecemos por aclarar la diferencia entre código `Síncrono vs Asíncrono`
+
+Un código `síncrono` es aquel código donde cada instrucción espera a la anterior para ejecutarse mientras que un `código asíncrono` no espera a las instrucciones diferidas y continúa con su ejecución:
+
+![1_Y41dOkntUbR3I4UCJBx9Xg](https://github.com/optimystic75/FullStack/assets/149194577/498ef383-af92-41c4-b82b-e7c78939f5ca)
 
 `async` y `await` son palabras clave en programación que se utilizan para manejar **código asíncrono** de una manera más legible y estructurada. Se utilizan en muchos lenguajes de programación, incluidos **JavaScript** y **Python**, para facilitar el trabajo con operaciones que pueden tardar en completarse, como llamadas a bases de datos, solicitudes de red o cualquier otra operación que implique E/S (entrada/salida). 
 
@@ -664,8 +668,6 @@ Las promesas se han vuelto una parte integral de la programación asincrónica e
 - `await` se utiliza dentro de una función `async` para pausar la ejecución de la función hasta que una promesa o un objeto similar a una futura se resuelva.
 - Permite escribir código asíncrono de una manera similar al código sincrónico, lo que facilita la lectura y el mantenimiento del código.
 - Cuando `await` se encuentra en el código, la función se pausa hasta que la operación asincrónica se complete, luego continúa con la ejecución del código siguiente.
-
-![1_GQAZITgyVhwf98vjki7S9A](https://github.com/optimystic75/FullStack/assets/149194577/d5d82dd1-4885-4fd9-a768-2141198c66c2)
 
 En resumen, **async** y **await** permiten escribir y manejar operaciones asincrónicas de una manera más legible y estructurada, haciendo que el código sea más fácil de entender y evitando el "callback hell" (anidamiento excesivo de funciones de devolución de llamada).
 
