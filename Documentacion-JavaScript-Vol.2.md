@@ -665,6 +665,8 @@ Las promesas se han vuelto una parte integral de la programación asincrónica e
 - Permite escribir código asíncrono de una manera similar al código sincrónico, lo que facilita la lectura y el mantenimiento del código.
 - Cuando `await` se encuentra en el código, la función se pausa hasta que la operación asincrónica se complete, luego continúa con la ejecución del código siguiente.
 
+![1_GQAZITgyVhwf98vjki7S9A](https://github.com/optimystic75/FullStack/assets/149194577/d5d82dd1-4885-4fd9-a768-2141198c66c2)
+
 En resumen, **async** y **await** permiten escribir y manejar operaciones asincrónicas de una manera más legible y estructurada, haciendo que el código sea más fácil de entender y evitando el "callback hell" (anidamiento excesivo de funciones de devolución de llamada).
 
 Veamos unos ejemplos de cómo usar `async` y `await` en dos lenguajes de programación comunes: `JavaScript` y `Python`.
